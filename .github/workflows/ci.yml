@@ -125,7 +125,7 @@ jobs:
       - name: Update Helm values.yaml image and tag
         run: |
           cd helm-repo
-          yq eval '.app.image = env(ECR_IMAGE) | .app.tag = env(IMAGE_TAG)' -i helm/vprofile/values.yaml
+          yq eval '.app.image = env(ECR_IMAGE) | .app.tag = env(IMAGE_TAG)' -i vprofile-helm/vprofile/values.yaml
         env:
           IMAGE_TAG: ${{ needs.docker-build-push.outputs.image_tag }}
           ECR_IMAGE: ${{ needs.docker-build-push.outputs.ecr_image }}
