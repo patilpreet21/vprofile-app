@@ -136,7 +136,7 @@ jobs:
           git config user.name "github-actions"
           git config user.email "actions@github.com"
           if ! git diff --quiet; then
-            git add helm/vprofile/values.yaml
+            git add vprofile-helm/vprofile/values.yaml
             git commit -m "Update Helm app.image and app.tag to ${IMAGE_TAG} on main"
             git push origin HEAD:main
           else
