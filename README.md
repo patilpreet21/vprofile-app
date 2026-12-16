@@ -255,7 +255,7 @@ This application is part of a broader AWS DevOps implementation.
 |---|---|
 | [vprofile-app](https://github.com/patilpreet21/vprofile-app) | Application source code and CI/CD pipeline |
 | [vprofile-infra](https://github.com/patilpreet21/vprofile-infra) | AWS infrastructure provisioning using Terraform |
-| vprofile-helm | Helm charts and Kubernetes deployment configuration |
+| [vprofile-helm](https://github.com/patilpreet21/vprofile-helm)  | Helm charts and Kubernetes deployment configuration |
 
 
 ## Key DevOps Implementation Highlights
