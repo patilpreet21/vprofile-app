@@ -277,7 +277,7 @@ This application is part of a broader AWS DevOps implementation.
 
 AWS DevOps Engineer | AWS | Kubernetes | Docker | Terraform | CI/CD
 
-## GitHub: [patilpreet21](https://github.com/patilpreet21)   
+## GitHub: [patilpreet21](https://github.com/patilpreet21) 
 ## LinkedIn: [Preet Patil](https://www.linkedin.com/in/preet-patil/)
 ---
 
