@@ -278,7 +278,7 @@ This application is part of a broader AWS DevOps implementation.
 AWS DevOps Engineer | AWS | Kubernetes | Docker | Terraform | CI/CD
 
 GitHub: [patilpreet21](https://github.com/patilpreet21)
-LinkedIn: [Preet Patil](www.linkedin.com/in/preet-patil)
+LinkedIn: [Preet Patil](https://www.linkedin.com/in/preet-patil/)
 ---
 
 *This project demonstrates hands-on implementation of CI/CD automation, containerization, and GitOps-based application delivery on AWS.*
